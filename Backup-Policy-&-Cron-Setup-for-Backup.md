@@ -122,10 +122,10 @@ Edit crontab:
 ## Weekly Full Backup (Sunday 2 AM)
 
 <img width="951" height="221" alt="image" src="https://github.com/user-attachments/assets/e23aabec-459d-4141-9200-86748258d870" />
+<img width="871" height="71" alt="image" src="https://github.com/user-attachments/assets/53ce1833-a45c-4c1e-9ca0-48d83c338fa5" />
 
 ## Daily Incremental Backup (Mon–Sat 2 AM)
 
 <img width="915" height="265" alt="image" src="https://github.com/user-attachments/assets/5d4548c1-540f-4c87-8f9c-5b886df9490e" />
-
 <img width="871" height="71" alt="image" src="https://github.com/user-attachments/assets/bc26b72a-a212-4678-9681-5a62b0583e08" />
 
